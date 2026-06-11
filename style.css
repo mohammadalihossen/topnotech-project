@@ -1,0 +1,176 @@
+/* Reset and Google Font Import */
+@import url('https://fonts.googleapis.com/css2?family=Oswald:wght@500;700&family=Poppins:wght@400;500;600;700&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background-color: #f0f2f5;
+    font-family: 'Poppins', sans-serif;
+}
+
+/* Main Banner Container - Fixed 800x80 */
+.banner-container {
+    width: 800px;
+    height: 80px;
+    background-color: #05144b; /* Deep Navy Blue */
+    display: flex;
+    align-items: center;
+    position: relative;
+    overflow: hidden;
+    padding-right: 10px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.15);
+}
+
+/* Left Semi-Circle White Background for Logo */
+.logo-section {
+    background-color: #ffffff;
+    height: 140px;
+    width: 110px;
+    border-radius: 50%;
+    position: absolute;
+    left: -35px;
+    top: -30px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding-left: 25px;
+    z-index: 1;
+}
+
+.main-logo {
+    width: 55px;
+    height: auto;
+    object-fit: contain;
+}
+
+/* Brand Title Style (TOPNOTCH EDUCATION) */
+.title-section {
+    margin-left: 90px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    line-height: 0.95;
+    font-family: 'Oswald', sans-serif;
+}
+
+.title-section .red-text {
+    color: #ff3b30; /* Vibrant Red */
+    font-size: 22px;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+}
+
+.title-section .white-text {
+    color: #ffffff;
+    font-size: 19px;
+    font-weight: 500;
+    letter-spacing: 0.5px;
+}
+
+/* Vertical text: STUDY IN: */
+.vertical-text {
+    color: #ffffff;
+    font-size: 10px;
+    font-weight: 600;
+    writing-mode: vertical-lr;
+    transform: rotate(180deg);
+    margin-left: 12px;
+    margin-right: 8px;
+    opacity: 0.9;
+    letter-spacing: 0.5px;
+}
+
+/* Countries Flags and Rounded Names Grid */
+.countries-grid {
+    display: grid;
+    grid-template-columns: repeat(3, auto);
+    grid-template-rows: repeat(2, 1fr);
+    gap: 4px 10px;
+    align-items: center;
+}
+
+.country-item {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+}
+
+.flag {
+    width: 28px;
+    height: 18px;
+    object-fit: cover;
+    border-radius: 1px;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.country-name {
+    background-color: #ffffff;
+    color: #0c2340;
+    font-size: 8.5px;
+    font-weight: 600;
+    padding: 2px 8px;
+    border-radius: 12px;
+    min-width: 48px;
+    text-align: center;
+    display: inline-block;
+}
+
+/* Specific styling for wider country names to keep alignment */
+.countries-grid .country-item:nth-child(2) .country-name,
+.countries-grid .country-item:nth-child(3) .country-name {
+    min-width: 65px;
+}
+
+/* Right Side Contact Box with Rounded Border */
+.contact-box {
+    margin-left: auto;
+    border: 1.5px solid #ffffff;
+    border-radius: 10px;
+    height: 66px;
+    width: 215px;
+    padding: 4px 8px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    color: #ffffff;
+}
+
+.contact-line {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 8.5px;
+    font-weight: 400;
+    margin-bottom: 1.5px;
+}
+
+.contact-line:last-child {
+    margin-bottom: 0;
+}
+
+.contact-line i {
+    font-size: 9px;
+    width: 10px;
+    text-align: center;
+}
+
+.icon-whatsapp {
+    color: #25D366; /* WhatsApp Green */
+}
+
+.icon-blue {
+    color: #52a3ff; /* Light Blue Icons */
+}
+
+.contact-line .address {
+    font-size: 7.5px;
+    line-height: 1.1;
+}
